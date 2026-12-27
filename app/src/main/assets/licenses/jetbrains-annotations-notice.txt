@@ -1,0 +1,5 @@
+JetBrains Annotations
+Copyright 2000–2013 JetBrains s.r.o.
+
+Included in the upstream annotations distribution:
+Copyright 2006 Sascha Weinreuter (org.intellij.lang.annotations).

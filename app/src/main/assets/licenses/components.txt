@@ -1,0 +1,2 @@
+org.jetbrains.kotlin:kotlin-stdlib:2.4.21|Kotlin Standard Library|Apache-2.0.txt|kotlin-stdlib-notice.txt
+org.jetbrains:annotations:13.0|JetBrains Annotations|Apache-2.0.txt|jetbrains-annotations-notice.txt

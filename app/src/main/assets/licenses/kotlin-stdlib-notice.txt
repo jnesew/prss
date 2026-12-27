@@ -1,0 +1,5 @@
+Kotlin Standard Library
+Copyright 2010–2026 JetBrains s.r.o. and Kotlin Programming Language contributors.
+
+The collection implementations include code based on the GWT AbstractList and
+AbstractMap, Copyright 2007 Google Inc., licensed under Apache License 2.0.
