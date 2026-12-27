@@ -23,4 +23,5 @@ text without a connection. Discovery, refresh and new thumbnails need a network.
 ## Development
 
 [Build and test](docs/BUILDING.md) · [Prepare a release](docs/RELEASING.md) ·
-[Dependency checks](docs/SECURITY.md) · [Library notices](docs/LICENSES.md)
+[Dependency checks](docs/SECURITY.md) · [Library notices](docs/LICENSES.md) ·
+[Contributing](CONTRIBUTING.md) · [PlainApps handbook](https://github.com/jnesew/plainapps_meta)

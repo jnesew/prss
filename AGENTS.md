@@ -6,6 +6,22 @@ PRSS (Plain RSS) is a focused Android RSS/Atom reader in the Plain family.
 Its application ID is `io.github.jnesew.prss`. See [Building](docs/BUILDING.md)
 and [Releasing](docs/RELEASING.md) for the commands and release checks.
 
+## PlainApps handbook
+
+Before editing, read the [PlainApps handbook](https://github.com/jnesew/plainapps_meta)
+README and the relevant guide. Look for a sibling checkout at `../PApps_Meta/`
+or `../plainapps_meta/` first, then use the public links in
+[Contributing](CONTRIBUTING.md#plainapps-guidance). If neither source is
+accessible, mention the gap and continue with this repository's instructions.
+
+- UI and features — `docs/development.md`. Check for duplicate feedback during design, implementation and review.
+- SDK, permissions and networking — `docs/android.md`.
+- Version updates — `docs/releases.md`. Check release notes, changelog and listing consistency.
+- Cross-app decisions — `docs/projects.md`.
+
+These paths are relative to the handbook root. This repository's requirements
+take precedence over shared defaults. Flag conflicts for review.
+
 ## Work isolation
 
 - Before non-trivial implementation, create a descriptive branch from the latest verified
